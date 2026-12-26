@@ -1,0 +1,47 @@
+{
+  "name": "offer-letter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A job offer that pays the candidate if the employer withdraws it.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite web",
+    "demo": "npm ci && vite web --open",
+    "build": "tsc && vite build web",
+    "preview": "vite preview web",
+    "check": "tsc && prettier --check .",
+    "format": "prettier --write .",
+    "test": "vitest run",
+    "test:browser": "playwright test",
+    "contracts:build": "stellar contract build",
+    "contracts:test": "stellar contract build && cargo test --workspace",
+    "deploy": "node scripts/deploy.ts",
+    "evidence": "node scripts/evidence.ts",
+    "verify": "node scripts/verify.ts"
+  },
+  "dependencies": {
+    "@stellar/freighter-api": "6.0.2",
+    "@stellar/stellar-sdk": "17.4.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2",
+    "vite": "8.4.5",
+    "vitest": "5.1.2"
+  },
+  "overrides": {
+    "axios": "1.23.0",
+    "semver": "^7.8.6"
+  }
+}

@@ -1,0 +1,11 @@
+target
+dist
+deployments
+test-results
+playwright-report
+node_modules
+package-lock.json
+docs
+demo
+*.md
+contracts/*/test_snapshots

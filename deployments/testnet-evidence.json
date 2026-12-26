@@ -1,0 +1,166 @@
+{
+  "recordedAt": "2026-12-26T17:03:45.985Z",
+  "employer": "GCV6Q5ASA2EZRZK37VXPRA6XDM6UI5HX37Q5V56J5LSUP6EAB6IFCST3",
+  "candidate": "GAOTPQV4M34BPKBYSXJTXYH5D7UYTXFT4Y2LKLI4TIHB7KPNIURWVMMU",
+  "runs": [
+    {
+      "title": "Withdrawn: the candidate is paid at once",
+      "contract": "CBTEGALAPYOCWUSXJHP4QMCLMWLNOVS22MIBFW7NMKHV5AH6GWHAUVKC",
+      "offer": 1,
+      "status": "withdrawn",
+      "paidToCandidate": "20000000000",
+      "transactions": [
+        {
+          "step": "Post the offer and lock $2,000",
+          "hash": "d8953409957d10b4d2421add85c76d1854ba3120fabcaf7d1241865e95d013e8"
+        },
+        {
+          "step": "Candidate accepts",
+          "hash": "98f7de4a6b7bc10c4a91faa7fc3e6b8f81e8d9802b296dd9b80c131054ec0f71"
+        },
+        {
+          "step": "Employer withdraws; $2,000 reaches the candidate",
+          "hash": "1573d53d8c8f36b95bdc95deea481575b6e8136db0c05f8fea593479ab4e88fc"
+        }
+      ]
+    },
+    {
+      "title": "Started: both confirm and the fee goes back",
+      "contract": "CAGAXRGV5HEEARX7QMEXXHXSSXGWAFPE523TVP3FSMLAGT6K4Q5MSGGA",
+      "offer": 1,
+      "status": "started",
+      "paidToCandidate": "0",
+      "transactions": [
+        {
+          "step": "Post the offer and lock $2,000",
+          "hash": "a3d24452d28535256baffe870146d5f2c2b5af79b17010d9b6984a9af1f7fee6"
+        },
+        {
+          "step": "Candidate accepts",
+          "hash": "3c9296d68ff8b352e8f002d1d16f26174a25490062c1d2968ad1d5eb4f567b10"
+        },
+        {
+          "step": "Employer confirms the start",
+          "hash": "5037cb10ab536e08e5e405e5afa8cf97088cac085f8253c848c2e88581b1b4c0"
+        },
+        {
+          "step": "Candidate confirms; $2,000 returns to the employer",
+          "hash": "4a39b7eeb61f412a028ca54cb608e1cae19d4c478ca21536dd9080d3610be2b9"
+        }
+      ]
+    },
+    {
+      "title": "Silent employer: the candidate claims (demo week)",
+      "contract": "CAGAXRGV5HEEARX7QMEXXHXSSXGWAFPE523TVP3FSMLAGT6K4Q5MSGGA",
+      "offer": 2,
+      "status": "claimed",
+      "paidToCandidate": "20000000000",
+      "transactions": [
+        {
+          "step": "Post the offer and lock $2,000",
+          "hash": "c3d9090eb676285fc1f4230547da6e8738600c6c0d9c64751985eeda9e6d439f"
+        },
+        {
+          "step": "Candidate accepts",
+          "hash": "6f3da9db4e6af69f932a970886f09ab65e7fac279ceef8318167e8031498853d"
+        },
+        {
+          "step": "A “week” of silence later, the candidate claims $2,000",
+          "hash": "87da98fd04acd72c76e78b197db12de6e4f2185008663e2fb13d81d8020f1486"
+        }
+      ]
+    },
+    {
+      "title": "Disputed start, then a split both agree",
+      "contract": "CAGAXRGV5HEEARX7QMEXXHXSSXGWAFPE523TVP3FSMLAGT6K4Q5MSGGA",
+      "offer": 3,
+      "status": "settled",
+      "paidToCandidate": "10000000000",
+      "transactions": [
+        {
+          "step": "Post the offer and lock $2,000",
+          "hash": "197b1e15b45650306d72e81d374e71ed5def96ba4162e3a576feb86bad84b106"
+        },
+        {
+          "step": "Candidate accepts",
+          "hash": "340c1e829b7a709d27dd531487d3b486ab163daa6b96d547687edf4a1ac1c650"
+        },
+        {
+          "step": "Employer reports a no-show; the money stays locked",
+          "hash": "f8c29b99a10474c567679407acf905cb62d9b04c7c831db118c42df29f15092e"
+        },
+        {
+          "step": "Candidate proposes half each",
+          "hash": "6d3e1d59f0aa387b097be00a0aabcc326a2b5bcb8241ba92ce233fea813be72f"
+        },
+        {
+          "step": "Employer agrees; $1,000 goes each way",
+          "hash": "a6adac9706d5677365ecb9ef2aac6b893a5c1d79e2a5e167812dd7e7208d9afc"
+        }
+      ]
+    },
+    {
+      "title": "Candidate backs out after the date was moved",
+      "contract": "CBTEGALAPYOCWUSXJHP4QMCLMWLNOVS22MIBFW7NMKHV5AH6GWHAUVKC",
+      "offer": 2,
+      "status": "backedOut",
+      "paidToCandidate": "0",
+      "transactions": [
+        {
+          "step": "Post the offer and lock $2,000",
+          "hash": "cc0c1a18cac8ebc409921337f73403d407991ce3952a26eff1d923b507691c7b"
+        },
+        {
+          "step": "Candidate accepts",
+          "hash": "66f02dd809dbb17c8b090ce2770ae7750869b25aeb91e545eeabb2df79c3ec5c"
+        },
+        {
+          "step": "Employer asks to start a week later",
+          "hash": "ad4d38a6c4b0f554765d7753f93458c28099ee44ce042f50ed713849129b4aa3"
+        },
+        {
+          "step": "Candidate agrees; the date moves",
+          "hash": "1ee173b68588ca779672f1aca2fdf456fbee9dc8f8bc8cc4c90771adcee94c55"
+        },
+        {
+          "step": "Candidate backs out; $2,000 returns to the employer",
+          "hash": "d71446de7823058529da588b4a6c46268538344d285cf95ccc47aac0aa8066ab"
+        }
+      ]
+    },
+    {
+      "title": "Never accepted: the employer cancels",
+      "contract": "CBTEGALAPYOCWUSXJHP4QMCLMWLNOVS22MIBFW7NMKHV5AH6GWHAUVKC",
+      "offer": 3,
+      "status": "cancelled",
+      "paidToCandidate": "0",
+      "transactions": [
+        {
+          "step": "Post the offer and lock $2,000",
+          "hash": "fa9db751bd2eeed326f26fbd5c0affa6a87ad3b11fb0debf06739270e8d3472f"
+        },
+        {
+          "step": "Employer cancels; $2,000 returns",
+          "hash": "01dcb759bcdaeafb37ef94c8c8d12906e559bd06edbfca4d5d3b982c2f300171"
+        }
+      ]
+    },
+    {
+      "title": "Open and accepted on the real-week contract",
+      "contract": "CBTEGALAPYOCWUSXJHP4QMCLMWLNOVS22MIBFW7NMKHV5AH6GWHAUVKC",
+      "offer": 4,
+      "status": "accepted",
+      "paidToCandidate": "0",
+      "transactions": [
+        {
+          "step": "Post the offer and lock $2,000",
+          "hash": "376c96900c2d0aebd2d76bfb1d98a17fc629b4c313ba1d86f170be63dc35dc5b"
+        },
+        {
+          "step": "Candidate accepts",
+          "hash": "cbd4abaf1538b6e2a577b6d4d37684968f95c6c344cb7e7f759f6adaeb751011"
+        }
+      ]
+    }
+  ]
+}

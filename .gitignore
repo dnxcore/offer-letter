@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+node_modules/
+target/
+dist/
+.stellar/
+*.log
+test_snapshots/
+test-results/
+playwright-report/
+demo/build/
+demo/exports/
+__pycache__/
